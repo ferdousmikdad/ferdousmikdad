@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://ferdousmikdad.com">
-    <img src="./assets/banner.svg" alt="Ferdous Mikdad, creative and UI/UX designer who builds" width="100%">
+    <img src="./assets/banner.svg" alt="Ferdous Mikdad, founder of Clipio and Seerah for Kids" width="100%">
   </a>
 </p>
 
@@ -15,20 +15,16 @@
 
 ## 👋 Hi there
 
-I'm a **Creative & UI/UX Designer** at **WPPOOL**, based in Dhaka, Bangladesh. I started in print and branding, moved into product design, and now I also build what I design.
-
-- 🎨 5+ years across branding, web and product design
-- 💻 Turning designs into working products with code and AI
-- 🖥️ My portfolio is a [whole macOS-style desktop in your browser](https://ferdousmikdad.com)
+I'm the founder of [**Clipio**](https://clipio.pro) and [**Seerah for Kids**](https://seerahforkids.com), and a creative designer from Dhaka, Bangladesh. I shape ideas and ship them with AI: I design the idea, direct the AI, and launch the product.
 
 ## 🚀 Featured work
 
 | Project | What it is |
 |---|---|
+| 📸 [**Clipio**](https://clipio.pro) | Screenshots, screen recording and GIFs in one app, for macOS and Windows. |
+| 🕋 [**Seerah for Kids**](https://seerahforkids.com) | A 3D Makkah where children explore and learn the Sirah, in Bangla and English. |
 | 🏠 [**Homeport**](https://homeport.ferdousmikdad.com) | Run, watch and share every local project from one place. Free and open source. |
 | 🎬 [**Clipframe**](https://github.com/ferdousmikdad/clipframe) | Make videos with code, or let Claude make them. |
-| 📸 [**Clipio**](https://clipio.pro) | My own screen recorder for macOS. |
-| 🖥️ [**Portfolio OS**](https://ferdousmikdad.com) | Draggable windows, a dock, a terminal and a few surprises. |
 
 ## 🧰 Toolbox
 
@@ -47,18 +43,7 @@ I'm a **Creative & UI/UX Designer** at **WPPOOL**, based in Dhaka, Bangladesh. I
 
 ---
 
-## 🎮 Take a break
-
-### Play something
-
-| Game | The challenge |
-|---|---|
-| 🟡 [**Pac-Man**](https://ferdousmikdad.com) | On my portfolio's home screen |
-| 🦖 [**Dino Adventure**](https://ferdousmikdad.github.io/dino-adventure/) | Jump, dodge, repeat |
-| ❤️ [**Press My Heart**](https://ferdousmikdad.github.io/press-my-heart/) | Go on, press it |
-| ⌨️ [**Typing Practice**](https://ferdousmikdad.com/tools/typing-practice.html) | How fast are you? |
-
-### 🧠 Designer's quiz: can you get 4 out of 4?
+## 🧠 Designer's quiz: can you get 3 out of 3?
 
 Pick your answer first, then click to reveal.
 
@@ -66,7 +51,7 @@ Pick your answer first, then click to reveal.
 <summary><b>1.</b> What is the minimum contrast for normal body text (WCAG AA)? &nbsp; <code>3:1</code> · <code>4.5:1</code> · <code>7:1</code></summary>
 <br>
 
-✅ **4.5:1**. Test your own colours with my [contrast checker](https://ferdousmikdad.com/tools/color-contrast-checker.html).
+✅ **4.5:1**.
 </details>
 
 <details>
@@ -81,24 +66,6 @@ Pick your answer first, then click to reveal.
 <br>
 
 ✅ **CMYK**. Check it before the neon green goes to the printer.
-</details>
-
-<details>
-<summary><b>4.</b> What is my portfolio's accent colour? &nbsp; <code>#007AFF</code> · <code>#CF0506</code> · <code>#34C759</code></summary>
-<br>
-
-✅ **#CF0506**, a confident red.
-</details>
-
-### 🥚 Secret mission
-
-<details>
-<summary>Open only if you're curious</summary>
-<br>
-
-1. Go to [ferdousmikdad.com](https://ferdousmikdad.com) on a computer.
-2. Open the **Terminal**.
-3. Type `neofetch` and press Enter.
 </details>
 
 ## 🐍 My contributions, being eaten
